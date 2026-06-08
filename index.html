@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MCUSEHAT - Solusi Lengkap Medical Check Up</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#eef6ff;
+color:#222;
+}
+
+.navbar{
+background:#fff;
+padding:18px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.logo h1{
+font-size:42px;
+font-weight:700;
+color:#0B4EA2;
+}
+
+.logo p{
+font-size:14px;
+color:#666;
+}
+
+.menu{
+display:flex;
+gap:25px;
+}
+
+.menu a{
+text-decoration:none;
+color:#222;
+font-weight:500;
+}
+
+.contact{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.contact a{
+text-decoration:none;
+color:#0B4EA2;
+font-weight:600;
+}
+
+.hero{
+padding:60px 6%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.hero-left{
+flex:1;
+min-width:320px;
+}
+
+.hero-left h1{
+font-size:70px;
+color:#0B4EA2;
+line-height:1;
+margin-bottom:15px;
+}
+
+.hero-left h2{
+font-size:30px;
+margin-bottom:20px;
+}
+
+.hero-left p{
+font-size:18px;
+margin-bottom:30px;
+max-width:600px;
+}
+
+.button-group{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 30px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+
+.btn-wa{
+background:#25D366;
+color:white;
+}
+
+.btn-mail{
+background:#0B4EA2;
+color:white;
+}
+
+.hero-right{
+flex:1;
+min-width:320px;
+}
+
+.hero-right img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.section{
+padding:60px 6%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.section-title h2{
+font-size:42px;
+color:#0B4EA2;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.card h3{
+color:#0B4EA2;
+margin-bottom:10px;
+}
+
+.footer{
+background:#0B4EA2;
+color:white;
+padding:50px 6%;
+text-align:center;
+}
+
+.footer a{
+color:white;
+text-decoration:none;
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 25px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+
+.hero-left h1{
+font-size:48px;
+}
+
+.hero-left h2{
+font-size:24px;
+}
+
+.menu{
+width:100%;
+justify-content:center;
+margin-top:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">
+<h1>MCUSEHAT</h1>
+<p>Solusi Lengkap Medical Check Up</p>
+</div>
+
+<div class="menu">
+<a href="#beranda">Beranda</a>
+<a href="#layanan">Layanan</a>
+<a href="#kontak">Kontak</a>
+</div>
+
+<div class="contact">
+
+<a href="https://wa.me/628119889082" target="_blank">
+?? 08119889082
+</a>
+
+<a href="mailto:hasil.sewamcu@gmail.com">
+? hasil.sewamcu@gmail.com
+</a>
+
+</div>
+
+</div>
+
+<section class="hero" id="beranda">
+
+<div class="hero-left">
+
+<h1>MCUSEHAT</h1>
+
+<h2>
+One Stop Solution Medical Check Up
+untuk Perusahaan & Klinik
+</h2>
+
+<p>
+Menyediakan rental alat kesehatan, portable rontgen,
+jasa laboratorium, sekat pemeriksaan, kendaraan MCU,
+dan support kebutuhan Medical Check Up secara profesional.
+</p>
+
+<div class="button-group">
+
+<a href="https://wa.me/628119889082"
+class="btn btn-wa"
+target="_blank">
+Chat WhatsApp
+</a>
+
+<a href="mailto:hasil.sewamcu@gmail.com"
+class="btn btn-mail">
+Kirim Email
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="foto1-sehatin.jpeg" alt="MCUSEHAT">
+
+</div>
+
+</section>
+
+<section class="section" id="layanan">
+
+<div class="section-title">
+<h2>Layanan Kami</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Rental Alat Kesehatan</h3>
+<p>EKG, Spirometer, Audiometer dan Treadmill Test.</p>
+</div>
+
+<div class="card">
+<h3>Portable Rontgen</h3>
+<p>Layanan rontgen mobile untuk pemeriksaan onsite.</p>
+</div>
+
+<div class="card">
+<h3>Jasa Laboratorium</h3>
+<p>Pemeriksaan darah, urine, narkoba dan medical screening.</p>
+</div>
+
+<d
